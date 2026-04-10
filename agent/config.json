@@ -1,0 +1,41 @@
+{
+  "machine_name": "",
+  "share_path": "\\\\CenterHost\\Share\\MonitorData",
+  "checks": {
+    "network": {
+      "enabled": true,
+      "targets": [
+        "192.168.1.1",
+        "192.168.1.100"
+      ]
+    },
+    "disk": {
+      "enabled": true,
+      "drives": [
+        "C:",
+        "D:"
+      ],
+      "min_free_gb": 10,
+      "min_free_percent": 10
+    },
+    "process": {
+      "enabled": true,
+      "names": [
+        "explorer"
+      ]
+    },
+    "log": {
+      "enabled": true,
+      "files": [
+        {
+          "path": "C:\\logs\\sample.log",
+          "max_age_minutes": 60,
+          "error_keywords": [
+            "Exception",
+            "Error"
+          ]
+        }
+      ]
+    }
+  }
+}

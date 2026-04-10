@@ -1,0 +1,11 @@
+{
+  "shared_dir": "C:\\lan-monitor\\data",
+  "heartbeat_timeout_minutes": 5,
+  "output_html": "C:\\lan-monitor\\jiankong.html",
+  "upload_to_remote": false,
+  "remote_linux_host": "192.168.1.200",
+  "remote_linux_user": "root",
+  "remote_linux_dir": "/var/www/html/monitor",
+  "remote_linux_key": "C:\\Users\\Administrator\\.ssh\\id_rsa",
+  "refresh_interval_seconds": 60
+}
