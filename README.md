@@ -57,7 +57,7 @@ center/
 ### 4.1 配置共享目录（建议先做）
 
 在 Center 机器准备一个共享目录（示例）：
-- `\\10.241.6.235\agent`
+- `\\10.10.10.10\agent`
 
 并确保：
 - Agent 机器对该共享目录具备写权限（至少创建/覆盖 json 文件）
@@ -125,16 +125,16 @@ center/
 ```json
 {
   "machine_name": "",
-  "share_path": "\\\\10.241.6.235\\agent",
+  "share_path": "\\\\10.10.10.10\\agent",
   "checks": {
-    "network": { "enabled": true, "targets": ["10.241.6.1", "10.241.6.235"] },
+    "network": { "enabled": true, "targets": ["10.10.10.253", "10.10.10.10"] },
     "disk": { "enabled": true, "drives": ["C:", "I:"], "min_free_gb": 10, "min_free_percent": 10 },
-    "process": { "enabled": true, "names": ["DMSTB"] },
+    "process": { "enabled": true, "names": ["TB"] },
     "log": {
       "enabled": true,
       "files": [
         {
-          "path": "I:\\DMSTB\\9001DMSTBnew\\latest.txt",
+          "path": "I:\\TB\\TBnew\\latest.txt",
           "max_age_minutes": 60,
           "error_keywords": ["Exception", "Error"]
         }
@@ -157,7 +157,7 @@ center/
 示例（按需修改）：
 ```json
 {
-  "shared_dir": "\\\\10.241.6.235\\agent",
+  "shared_dir": "\\\\10.10.10.10\\agent",
   "heartbeat_timeout_minutes": 5,
   "output_html": "D:\\workspace\\clean-file\\center\\jiankong.html",
   "upload_to_remote": false,
